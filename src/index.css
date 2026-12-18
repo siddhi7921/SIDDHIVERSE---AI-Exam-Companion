@@ -1,0 +1,209 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    
+    /* Base colors - Clean white background with deep blue text */
+    --background: 210 40% 98%;
+    --foreground: 220 25% 15%;
+    
+    /* Card colors - Subtle elevation */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 15%;
+    
+    /* Popover colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 15%;
+    
+    /* Primary - Deep educational blue (trust, intelligence) */
+    --primary: 220 70% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Warm motivational orange */
+    --secondary: 30 90% 55%;
+    --secondary-foreground: 220 25% 15%;
+    
+    /* Muted - Neutral tones for less emphasis */
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 10% 45%;
+    
+    /* Accent - Light blue for highlights */
+    --accent: 220 60% 92%;
+    --accent-foreground: 220 70% 35%;
+    
+    /* Success - Achievement green */
+    --success: 145 65% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    /* Warning - Attention yellow */
+    --warning: 45 95% 55%;
+    --warning-foreground: 220 25% 15%;
+    
+    /* Info - Information blue */
+    --info: 200 80% 50%;
+    --info-foreground: 0 0% 100%;
+    
+    /* Destructive - Error red */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Border and input */
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 220 70% 50%;
+    
+    /* Chart colors - Educational palette */
+    --chart-1: 220 70% 50%;
+    --chart-2: 145 65% 45%;
+    --chart-3: 30 90% 55%;
+    --chart-4: 260 60% 55%;
+    --chart-5: 340 75% 55%;
+    
+    /* Sidebar - Clean and professional */
+    --sidebar-background: 220 25% 15%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 220 70% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 30% 22%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 25% 25%;
+    --sidebar-ring: 220 70% 50%;
+    
+    /* Education specific colors */
+    --education-blue: 220 70% 50%;
+    --education-green: 145 65% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220, 70%, 50%), hsl(260, 60%, 55%));
+    --gradient-card: linear-gradient(135deg, hsl(220, 60%, 96%), hsl(260, 40%, 96%));
+    --gradient-background: linear-gradient(180deg, hsl(210, 40%, 98%), hsl(220, 40%, 96%));
+    
+    /* Shadows */
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+
+  .dark {
+    /* Base colors - Dark blue background */
+    --background: 220 30% 8%;
+    --foreground: 210 40% 98%;
+    
+    /* Card colors */
+    --card: 220 25% 12%;
+    --card-foreground: 210 40% 98%;
+    
+    /* Popover colors */
+    --popover: 220 25% 12%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Primary - Bright blue for dark mode */
+    --primary: 220 80% 60%;
+    --primary-foreground: 220 30% 8%;
+    
+    /* Secondary - Warm orange */
+    --secondary: 30 85% 60%;
+    --secondary-foreground: 220 30% 8%;
+    
+    /* Muted */
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 15% 65%;
+    
+    /* Accent */
+    --accent: 220 30% 20%;
+    --accent-foreground: 220 80% 70%;
+    
+    /* Success */
+    --success: 145 60% 50%;
+    --success-foreground: 220 30% 8%;
+    
+    /* Warning */
+    --warning: 45 90% 60%;
+    --warning-foreground: 220 30% 8%;
+    
+    /* Info */
+    --info: 200 75% 55%;
+    --info-foreground: 220 30% 8%;
+    
+    /* Destructive */
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Border and input */
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 220 80% 60%;
+    
+    /* Chart colors */
+    --chart-1: 220 80% 60%;
+    --chart-2: 145 60% 50%;
+    --chart-3: 30 85% 60%;
+    --chart-4: 260 65% 60%;
+    --chart-5: 340 70% 60%;
+    
+    /* Sidebar */
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 220 80% 60%;
+    --sidebar-primary-foreground: 220 30% 8%;
+    --sidebar-accent: 220 25% 16%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 220 80% 60%;
+    
+    /* Education specific colors */
+    --education-blue: 220 80% 60%;
+    --education-green: 145 60% 50%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220, 80%, 60%), hsl(260, 65%, 60%));
+    --gradient-card: linear-gradient(135deg, hsl(220, 25%, 14%), hsl(260, 25%, 14%));
+    --gradient-background: linear-gradient(180deg, hsl(220, 30%, 8%), hsl(220, 25%, 12%));
+    
+    /* Shadows */
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(260, 60%, 55%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  
+  .celebration-glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+  
+  @keyframes glow {
+    0%, 100% {
+      text-shadow: 0 0 10px hsl(var(--primary) / 0.5),
+                   0 0 20px hsl(var(--primary) / 0.3);
+    }
+    50% {
+      text-shadow: 0 0 20px hsl(var(--primary) / 0.8),
+                   0 0 30px hsl(var(--primary) / 0.5);
+    }
+  }
+}
